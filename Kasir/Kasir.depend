@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1740933562 source:c:\strukdat\tubes strukdat\kasir\main.cpp
+	<iostream>
+
+1798370633 source:c:\strukdat\tubes strukdat\kasir\kasir.cpp
+	"Kasir.h"
+
+1798370644 c:\strukdat\tubes strukdat\kasir\kasir.h
+	<iostream>
+	<string>
+
